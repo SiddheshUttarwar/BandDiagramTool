@@ -28,6 +28,7 @@ No Python and no installation needed.
 | Windows 10 or 11 (64-bit) | **[EpiBand-windows.zip](https://github.com/SiddheshUttarwar/BandDiagramTool/releases/latest/download/EpiBand-windows.zip)** |
 | macOS, Apple Silicon (M1-M4) | **[EpiBand-macos-arm64.zip](https://github.com/SiddheshUttarwar/BandDiagramTool/releases/latest/download/EpiBand-macos-arm64.zip)** |
 | macOS, Intel | **[EpiBand-macos-intel.zip](https://github.com/SiddheshUttarwar/BandDiagramTool/releases/latest/download/EpiBand-macos-intel.zip)** |
+| Android phone or tablet (64-bit ARM, Android 7+) | **[EpiBand-android.apk](https://github.com/SiddheshUttarwar/BandDiagramTool/releases/latest/download/EpiBand-android.apk)** |
 
 **Windows:** extract the zip, open the `EpiBand` folder and run `EpiBand.exe`, keeping the
 `_internal` folder beside it. The program is not code-signed, so Windows may show "Windows
@@ -37,6 +38,10 @@ protected your PC" the first time: choose **More info**, then **Run anyway**.
 first time, right-click it and choose **Open** (on macOS 15, try to open it once, then
 **System Settings ▸ Privacy & Security ▸ Open Anyway**). If macOS reports the app as damaged,
 run once in Terminal: `xattr -dr com.apple.quarantine /Applications/EpiBand.app`.
+
+**Android:** download the APK on the phone or tablet and open it; allow installs from that
+source when Android asks. The full solver runs on the device, offline. The first start takes up
+to a minute, and quantum solves of large structures take several minutes.
 
 Start with **File ▸ New from Template**. Solved results are written as CSV to a `results`
 folder. Everything under [Using the GUI](#using-the-gui) applies; the command-line scripts and
